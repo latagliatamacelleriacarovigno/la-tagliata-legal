@@ -363,7 +363,7 @@
   <h1 class="display">Informativa sulla Privacy</h1>
   <p class="hero-sub">Come La Tagliata SRLS tratta i dati di chi usa l'app per ordinare e ritirare in negozio.</p>
   <div class="chips">
-    <span class="chip">Ultimo aggiornamento: <strong>28/08/2026</strong></span>
+    <span class="chip">Ultimo aggiornamento: <strong>30/12/2026</strong></span>
     <span class="chip">Ambito: <strong>Android e iOS</strong></span>
   </div>
 </header>
@@ -400,6 +400,7 @@
         <li><strong>Dati dell'account</strong> &mdash; indirizzo email e, se accedi con Google o Apple, l'identificativo dell'account e il nome associato. La password del tuo account Google o Apple non viene mai raccolta n&eacute; memorizzata da noi.</li>
         <li><strong>Numero di telefono</strong> &mdash; verificato tramite codice inviato via SMS, usato per confermare e gestire i tuoi ordini.</li>
         <li><strong>Dati inseriti nel profilo e negli ordini</strong> &mdash; nome, prodotti richiesti, eventuali note, data e orario di ritiro scelto.</li>
+        <li><strong>Dati per le notifiche</strong> &mdash; se autorizzi le notifiche, un codice che identifica l'app sul tuo dispositivo, il tipo di dispositivo (Android o iOS) e la lingua dell'app.</li>
       </ul>
       <p>Non trattiamo categorie particolari di dati (art. 9 GDPR: salute, origine etnica, opinioni politiche/religiose, ecc.) n&eacute; dati su condanne penali o reati (art. 10 GDPR). Non facciamo profilazione n&eacute; decisioni automatizzate (art. 22 GDPR).</p>
     </section>
@@ -411,7 +412,7 @@
       <ul>
         <li>farti accedere in modo sicuro all'app (autenticazione);</li>
         <li>gestire i tuoi ordini, dalla creazione al ritiro in negozio;</li>
-        <li>contattarti per questioni relative a un tuo ordine (es. conferma, modifiche, annullamento).</li>
+        <li>contattarti per questioni relative a un tuo ordine (es. conferma, modifiche, annullamento), anche con notifiche sul dispositivo se le hai autorizzate.</li>
       </ul>
       <p>Non usiamo i tuoi dati per pubblicit&agrave;, non facciamo profilazione di marketing e non li vendiamo n&eacute; li cediamo a terzi per fini commerciali.</p>
     </section>
@@ -429,14 +430,18 @@
         <li><strong>Supabase</strong> (hosting del database e autenticazione) &mdash; i dati sono conservati su server situati nell'Unione Europea.</li>
         <li><strong>Google Sign-In</strong> (Google LLC) &mdash; utilizzato solo come metodo di autenticazione opzionale; si applica anche l'informativa privacy di Google.</li>
         <li><strong>Sign in with Apple</strong> (Apple Inc.) &mdash; utilizzato solo come metodo di autenticazione opzionale su iOS; si applica anche l'informativa privacy di Apple.</li>
+        <li><strong>Twilio</strong> (Twilio Inc.) &mdash; invia l'SMS con il codice di verifica; riceve il tuo numero di telefono.</li>
+        <li><strong>Firebase Cloud Messaging</strong> (Google LLC) e <strong>Apple Push Notification service</strong> (Apple Inc.) &mdash; consegnano le notifiche, rispettivamente su Android e su iOS; ricevono il codice del dispositivo e il testo della notifica (es. numero e stato dell'ordine). Le notifiche inviate al negozio per un nuovo ordine contengono anche il tuo nome.</li>
       </ul>
-      <p>Nessun altro servizio di terze parti (analytics, pubblicit&agrave;, tracciamento) &egrave; integrato nell'app.</p>
+      <p>Puoi disattivare le notifiche in qualsiasi momento dalle impostazioni del dispositivo: l'app continua a funzionare.</p>
+      <p>Alcuni di questi fornitori possono trattare dati anche fuori dall'Unione Europea, ad esempio negli Stati Uniti. In questi casi il trasferimento avviene con le garanzie previste dal GDPR (decisioni di adeguatezza o clausole contrattuali tipo).</p>
+      <p>Nessun servizio di analytics, pubblicit&agrave; o tracciamento &egrave; integrato nell'app.</p>
     </section>
 
     <section id="s6">
       <span class="num">6</span>
       <h2>Conservazione dei dati</h2>
-      <p>I dati del tuo account restano finch&eacute; mantieni attivo l'account sull'app. I dati dei tuoi ordini vengono conservati anche successivamente, per il tempo necessario a rispettare eventuali obblighi di legge (es. fiscali/contabili). Puoi chiedere in qualsiasi momento la cancellazione del tuo account, vedi la <a href="elimina-account.html">pagina dedicata</a>.</p>
+      <p>I dati del tuo account restano finch&eacute; mantieni attivo l'account sull'app. I dati per le notifiche vengono eliminati quando esci dall'account o lo cancelli. I dati dei tuoi ordini vengono conservati anche successivamente, per il tempo necessario a rispettare eventuali obblighi di legge (es. fiscali/contabili). Puoi chiedere in qualsiasi momento la cancellazione del tuo account, vedi la <a href="elimina-account.html">pagina dedicata</a>.</p>
     </section>
 
     <section id="s7">
